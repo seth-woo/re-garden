@@ -20,7 +20,6 @@ TO-DOs
 - [ ] Setup of new TGVR TNB Account (Pending Probate)
 - [ ] TGVR Renovation Works (Cabinet Fixing 18 Dec 26' onwards, Reno Inquiry Nov 26' to Dec 26', Reno Works Jan 27' onwards, Pay Pre-Reno Down Payment of MYR 5k)
 - [ ] PB Cheques for Charity (Future)
-- [ ] Top up Mom's Aeon Wallet
 - [ ] Setup of Mom's Wise Acc (Future)
 - [ ] MY ID Renewal (Future)
 - [ ] MY Passport Renewal (Future) *before 14 Jul 2030*
