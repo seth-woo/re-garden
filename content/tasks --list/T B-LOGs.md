@@ -9,7 +9,7 @@ TO-DOs
 - [ ] Personal Birthday Charity
 - [ ] Purchase of Air Tickets (Pending Student Visa)
 - [ ] Student Accommodation Booking (Pending Student Visa)
-- [ ] Physical Driving License & IDP Application (Pending Air Tickets Purchase)
+- [ ] Physical Driving License Application (Pending Air Tickets Purchase)
 - [ ] Personal Website (Domain Name, Deployment)
 - [ ] Change of House Ownership Details for TGV + Buntong (Pending Probate)
 - [ ] Change of Car Ownership Details for Yellow + Blue Cars (Pending Probate)
