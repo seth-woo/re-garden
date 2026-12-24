@@ -19,6 +19,8 @@ TO-DOs
 - [ ] Closure of current TNB Account and Transfer of Ownership (Pending Probate & Estate Acc)
 - [ ] Setup of new TGVR TNB Account (Pending Probate)
 - [ ] TGVR Renovation Works (Cabinet Fixing 18 Dec 26' onwards, Reno Inquiry Nov 26' to Dec 26', Reno Works Jan 27' onwards, Pay Pre-Reno Down Payment of MYR 5k)
+- [ ] Activate OSHC Membership Online Upon Arrival (*Update Details so OSHC Membership Card can be sent to me*) (Pending Arrival)
+- [ ] Print out VEVO (onshore) status for Enrollment (Pending Arrival)
 - [ ] PB Cheques for Charity (Future)
 - [ ] Setup of Mom's Wise Acc (Future)
 - [ ] MY ID Renewal (Future)
